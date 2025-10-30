@@ -33,6 +33,9 @@ const GameCanvas = ({ onScoreUpdate, onGameOver, level, onLevelComplete }) => {
       });
     }
     setIslands(newIslands);
+    setScore(0);
+    setShotsRemaining(10);
+    setGameState('aiming');
   }, [level]);
 
   // Game loop
