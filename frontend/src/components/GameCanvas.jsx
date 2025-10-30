@@ -203,7 +203,7 @@ const GameCanvas = ({ onScoreUpdate, onGameOver, level, onLevelComplete }) => {
 
       // Check level completion
       const activeIslands = islands.filter(i => !i.hit).length;
-      if (activeIslands === 0 && projectiles.length === 0) {
+      if (islands.length > 0 && activeIslands === 0 && projectiles.length === 0 && gameState === 'aiming') {
         onLevelComplete(score);
         return;
       }
